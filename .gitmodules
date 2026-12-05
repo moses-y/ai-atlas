@@ -1,0 +1,696 @@
+[submodule "claude-code/claude-brain"]
+	path = claude-code/claude-brain
+	url = https://github.com/moses-y/claude-brain.git
+[submodule "claude-code/claude-code"]
+	path = claude-code/claude-code
+	url = https://github.com/moses-y/claude-code.git
+[submodule "claude-code/claude-code-remote"]
+	path = claude-code/claude-code-remote
+	url = https://github.com/moses-y/claude-code-remote.git
+[submodule "claude-code/claude-code-router"]
+	path = claude-code/claude-code-router
+	url = https://github.com/moses-y/claude-code-router.git
+[submodule "claude-code/claude-prism"]
+	path = claude-code/claude-prism
+	url = https://github.com/moses-y/claude-prism.git
+[submodule "claude-code/claude-reflect"]
+	path = claude-code/claude-reflect
+	url = https://github.com/moses-y/claude-reflect.git
+[submodule "claude-code/claude-s40"]
+	path = claude-code/claude-s40
+	url = https://github.com/moses-y/claude-s40.git
+[submodule "claude-code/claude-scholar"]
+	path = claude-code/claude-scholar
+	url = https://github.com/moses-y/claude-scholar.git
+[submodule "claude-code/claude-supermemory"]
+	path = claude-code/claude-supermemory
+	url = https://github.com/moses-y/claude-supermemory.git
+[submodule "claude-code/claude-task-master"]
+	path = claude-code/claude-task-master
+	url = https://github.com/moses-y/claude-task-master.git
+[submodule "claude-code/claude-video"]
+	path = claude-code/claude-video
+	url = https://github.com/moses-y/claude-video.git
+[submodule "claude-code/code-migration-kit-with-claude-code"]
+	path = claude-code/code-migration-kit-with-claude-code
+	url = https://github.com/moses-y/code-migration-kit-with-claude-code.git
+[submodule "claude-code/everything-claude-code"]
+	path = claude-code/everything-claude-code
+	url = https://github.com/moses-y/everything-claude-code.git
+[submodule "claude-code/explore-claude-code"]
+	path = claude-code/explore-claude-code
+	url = https://github.com/moses-y/explore-claude-code.git
+[submodule "claude-code/free-claude-code"]
+	path = claude-code/free-claude-code
+	url = https://github.com/moses-y/free-claude-code.git
+[submodule "context-engineering/Acontext"]
+	path = context-engineering/Acontext
+	url = https://github.com/moses-y/Acontext.git
+[submodule "context-engineering/CodeGraphContext"]
+	path = context-engineering/CodeGraphContext
+	url = https://github.com/moses-y/CodeGraphContext.git
+[submodule "context-engineering/OpenContext"]
+	path = context-engineering/OpenContext
+	url = https://github.com/moses-y/OpenContext.git
+[submodule "context-engineering/arscontexta"]
+	path = context-engineering/arscontexta
+	url = https://github.com/moses-y/arscontexta.git
+[submodule "context-engineering/context-engineering-kit"]
+	path = context-engineering/context-engineering-kit
+	url = https://github.com/moses-y/context-engineering-kit.git
+[submodule "context-engineering/sharedcontext"]
+	path = context-engineering/sharedcontext
+	url = https://github.com/moses-y/sharedcontext.git
+[submodule "mcp/MCP-Security-Testing-Guide"]
+	path = mcp/MCP-Security-Testing-Guide
+	url = https://github.com/moses-y/MCP-Security-Testing-Guide.git
+[submodule "mcp/ProxmoxMCP-Plus"]
+	path = mcp/ProxmoxMCP-Plus
+	url = https://github.com/moses-y/ProxmoxMCP-Plus.git
+[submodule "mcp/SocratiCode"]
+	path = mcp/SocratiCode
+	url = https://github.com/moses-y/SocratiCode.git
+[submodule "mcp/anythingmcp"]
+	path = mcp/anythingmcp
+	url = https://github.com/moses-y/anythingmcp.git
+[submodule "mcp/atomic-mail-agentic"]
+	path = mcp/atomic-mail-agentic
+	url = https://github.com/moses-y/atomic-mail-agentic.git
+[submodule "mcp/colab-mcp"]
+	path = mcp/colab-mcp
+	url = https://github.com/moses-y/colab-mcp.git
+[submodule "mcp/continuum"]
+	path = mcp/continuum
+	url = https://github.com/moses-y/continuum.git
+[submodule "mcp/cve-mcp-server"]
+	path = mcp/cve-mcp-server
+	url = https://github.com/moses-y/cve-mcp-server.git
+[submodule "mcp/fastapi_mcp"]
+	path = mcp/fastapi_mcp
+	url = https://github.com/moses-y/fastapi_mcp.git
+[submodule "mcp/freecad-mcp"]
+	path = mcp/freecad-mcp
+	url = https://github.com/moses-y/freecad-mcp.git
+[submodule "mcp/luma-events-mcp"]
+	path = mcp/luma-events-mcp
+	url = https://github.com/moses-y/luma-events-mcp.git
+[submodule "mcp/mcp-memory-service"]
+	path = mcp/mcp-memory-service
+	url = https://github.com/moses-y/mcp-memory-service.git
+[submodule "mcp/mcp-toolbox"]
+	path = mcp/mcp-toolbox
+	url = https://github.com/moses-y/mcp-toolbox.git
+[submodule "mcp/mcp-unity"]
+	path = mcp/mcp-unity
+	url = https://github.com/moses-y/mcp-unity.git
+[submodule "mcp/mobile-mcp"]
+	path = mcp/mobile-mcp
+	url = https://github.com/moses-y/mobile-mcp.git
+[submodule "mcp/octocode"]
+	path = mcp/octocode
+	url = https://github.com/moses-y/octocode.git
+[submodule "mcp/onshape-mcp"]
+	path = mcp/onshape-mcp
+	url = https://github.com/moses-y/onshape-mcp.git
+[submodule "mcp/opennews-mcp"]
+	path = mcp/opennews-mcp
+	url = https://github.com/moses-y/opennews-mcp.git
+[submodule "mcp/webclaw"]
+	path = mcp/webclaw
+	url = https://github.com/moses-y/webclaw.git
+[submodule "mcp/world-intel-mcp"]
+	path = mcp/world-intel-mcp
+	url = https://github.com/moses-y/world-intel-mcp.git
+[submodule "mcp/x64dbg-mcp-server"]
+	path = mcp/x64dbg-mcp-server
+	url = https://github.com/moses-y/x64dbg-mcp-server.git
+[submodule "memory/MemOS"]
+	path = memory/MemOS
+	url = https://github.com/moses-y/MemOS.git
+[submodule "memory/Memento-Skills"]
+	path = memory/Memento-Skills
+	url = https://github.com/moses-y/Memento-Skills.git
+[submodule "memory/MemoryOS"]
+	path = memory/MemoryOS
+	url = https://github.com/moses-y/MemoryOS.git
+[submodule "memory/TencentDB-Agent-Memory"]
+	path = memory/TencentDB-Agent-Memory
+	url = https://github.com/moses-y/TencentDB-Agent-Memory.git
+[submodule "memory/claude-supermemory"]
+	path = memory/claude-supermemory
+	url = https://github.com/moses-y/claude-supermemory.git
+[submodule "memory/graph-memory"]
+	path = memory/graph-memory
+	url = https://github.com/moses-y/graph-memory.git
+[submodule "memory/hipocampus"]
+	path = memory/hipocampus
+	url = https://github.com/moses-y/hipocampus.git
+[submodule "memory/mcp-memory-service"]
+	path = memory/mcp-memory-service
+	url = https://github.com/moses-y/mcp-memory-service.git
+[submodule "memory/memora"]
+	path = memory/memora
+	url = https://github.com/moses-y/memora.git
+[submodule "memory/okf-agent-memory"]
+	path = memory/okf-agent-memory
+	url = https://github.com/moses-y/okf-agent-memory.git
+[submodule "memory/shodh-memory"]
+	path = memory/shodh-memory
+	url = https://github.com/moses-y/shodh-memory.git
+[submodule "memory/supermemory"]
+	path = memory/supermemory
+	url = https://github.com/moses-y/supermemory.git
+[submodule "plugins/AI-research-SKILLs"]
+	path = plugins/AI-research-SKILLs
+	url = https://github.com/moses-y/AI-research-SKILLs.git
+[submodule "plugins/Apify-agent-skills"]
+	path = plugins/Apify-agent-skills
+	url = https://github.com/moses-y/Apify-agent-skills.git
+[submodule "plugins/BeautifulRust"]
+	path = plugins/BeautifulRust
+	url = https://github.com/moses-y/BeautifulRust.git
+[submodule "plugins/Grafanaskills"]
+	path = plugins/Grafanaskills
+	url = https://github.com/moses-y/Grafanaskills.git
+[submodule "plugins/Interface-skills"]
+	path = plugins/Interface-skills
+	url = https://github.com/moses-y/Interface-skills.git
+[submodule "plugins/NeMo-Relay"]
+	path = plugins/NeMo-Relay
+	url = https://github.com/moses-y/NeMo-Relay.git
+[submodule "plugins/Obsidian-CodeSpace"]
+	path = plugins/Obsidian-CodeSpace
+	url = https://github.com/moses-y/Obsidian-CodeSpace.git
+[submodule "plugins/ResumeSkills"]
+	path = plugins/ResumeSkills
+	url = https://github.com/moses-y/ResumeSkills.git
+[submodule "plugins/SciAgent-Skills"]
+	path = plugins/SciAgent-Skills
+	url = https://github.com/moses-y/SciAgent-Skills.git
+[submodule "plugins/SocratiCode"]
+	path = plugins/SocratiCode
+	url = https://github.com/moses-y/SocratiCode.git
+[submodule "plugins/SwiftUI-Agent-Skill"]
+	path = plugins/SwiftUI-Agent-Skill
+	url = https://github.com/moses-y/SwiftUI-Agent-Skill.git
+[submodule "plugins/Understand-Anything"]
+	path = plugins/Understand-Anything
+	url = https://github.com/moses-y/Understand-Anything.git
+[submodule "plugins/agentmemory"]
+	path = plugins/agentmemory
+	url = https://github.com/moses-y/agentmemory.git
+[submodule "plugins/agents-cli"]
+	path = plugins/agents-cli
+	url = https://github.com/moses-y/agents-cli.git
+[submodule "plugins/agentskills"]
+	path = plugins/agentskills
+	url = https://github.com/moses-y/agentskills.git
+[submodule "plugins/android-reverse-engineering-skill"]
+	path = plugins/android-reverse-engineering-skill
+	url = https://github.com/moses-y/android-reverse-engineering-skill.git
+[submodule "plugins/appllama-skills"]
+	path = plugins/appllama-skills
+	url = https://github.com/moses-y/appllama-skills.git
+[submodule "plugins/arscontexta"]
+	path = plugins/arscontexta
+	url = https://github.com/moses-y/arscontexta.git
+[submodule "plugins/avoid-ai-writing"]
+	path = plugins/avoid-ai-writing
+	url = https://github.com/moses-y/avoid-ai-writing.git
+[submodule "plugins/axton-obsidian-visual-skills"]
+	path = plugins/axton-obsidian-visual-skills
+	url = https://github.com/moses-y/axton-obsidian-visual-skills.git
+[submodule "plugins/cc-wf-studio"]
+	path = plugins/cc-wf-studio
+	url = https://github.com/moses-y/cc-wf-studio.git
+[submodule "plugins/claude-brain"]
+	path = plugins/claude-brain
+	url = https://github.com/moses-y/claude-brain.git
+[submodule "plugins/claude-reflect"]
+	path = plugins/claude-reflect
+	url = https://github.com/moses-y/claude-reflect.git
+[submodule "plugins/claude-scholar"]
+	path = plugins/claude-scholar
+	url = https://github.com/moses-y/claude-scholar.git
+[submodule "plugins/claude-supermemory"]
+	path = plugins/claude-supermemory
+	url = https://github.com/moses-y/claude-supermemory.git
+[submodule "plugins/claude-task-master"]
+	path = plugins/claude-task-master
+	url = https://github.com/moses-y/claude-task-master.git
+[submodule "plugins/claude-video"]
+	path = plugins/claude-video
+	url = https://github.com/moses-y/claude-video.git
+[submodule "plugins/claudian"]
+	path = plugins/claudian
+	url = https://github.com/moses-y/claudian.git
+[submodule "plugins/commerce-agents"]
+	path = plugins/commerce-agents
+	url = https://github.com/moses-y/commerce-agents.git
+[submodule "plugins/context-engineering-kit"]
+	path = plugins/context-engineering-kit
+	url = https://github.com/moses-y/context-engineering-kit.git
+[submodule "plugins/core"]
+	path = plugins/core
+	url = https://github.com/moses-y/core.git
+[submodule "plugins/cyclomatic-complexity-skill"]
+	path = plugins/cyclomatic-complexity-skill
+	url = https://github.com/moses-y/cyclomatic-complexity-skill.git
+[submodule "plugins/dbt-agent-skills"]
+	path = plugins/dbt-agent-skills
+	url = https://github.com/moses-y/dbt-agent-skills.git
+[submodule "plugins/design-extract"]
+	path = plugins/design-extract
+	url = https://github.com/moses-y/design-extract.git
+[submodule "plugins/developer-skill-pack"]
+	path = plugins/developer-skill-pack
+	url = https://github.com/moses-y/developer-skill-pack.git
+[submodule "plugins/diagram-design"]
+	path = plugins/diagram-design
+	url = https://github.com/moses-y/diagram-design.git
+[submodule "plugins/elephant-goldfish-model"]
+	path = plugins/elephant-goldfish-model
+	url = https://github.com/moses-y/elephant-goldfish-model.git
+[submodule "plugins/everything-claude-code"]
+	path = plugins/everything-claude-code
+	url = https://github.com/moses-y/everything-claude-code.git
+[submodule "plugins/fable-method"]
+	path = plugins/fable-method
+	url = https://github.com/moses-y/fable-method.git
+[submodule "plugins/fastapi-vscode"]
+	path = plugins/fastapi-vscode
+	url = https://github.com/moses-y/fastapi-vscode.git
+[submodule "plugins/flowspec"]
+	path = plugins/flowspec
+	url = https://github.com/moses-y/flowspec.git
+[submodule "plugins/flyai-skill"]
+	path = plugins/flyai-skill
+	url = https://github.com/moses-y/flyai-skill.git
+[submodule "plugins/govctl"]
+	path = plugins/govctl
+	url = https://github.com/moses-y/govctl.git
+[submodule "plugins/headroom"]
+	path = plugins/headroom
+	url = https://github.com/moses-y/headroom.git
+[submodule "plugins/hipocampus"]
+	path = plugins/hipocampus
+	url = https://github.com/moses-y/hipocampus.git
+[submodule "plugins/iFixAi"]
+	path = plugins/iFixAi
+	url = https://github.com/moses-y/iFixAi.git
+[submodule "plugins/last30days-skill"]
+	path = plugins/last30days-skill
+	url = https://github.com/moses-y/last30days-skill.git
+[submodule "plugins/lich-skills"]
+	path = plugins/lich-skills
+	url = https://github.com/moses-y/lich-skills.git
+[submodule "plugins/luma-events-mcp"]
+	path = plugins/luma-events-mcp
+	url = https://github.com/moses-y/luma-events-mcp.git
+[submodule "plugins/macrodata"]
+	path = plugins/macrodata
+	url = https://github.com/moses-y/macrodata.git
+[submodule "plugins/marketplace"]
+	path = plugins/marketplace
+	url = https://github.com/moses-y/marketplace.git
+[submodule "plugins/mcp-memory-service"]
+	path = plugins/mcp-memory-service
+	url = https://github.com/moses-y/mcp-memory-service.git
+[submodule "plugins/memsearch"]
+	path = plugins/memsearch
+	url = https://github.com/moses-y/memsearch.git
+[submodule "plugins/mgrep"]
+	path = plugins/mgrep
+	url = https://github.com/moses-y/mgrep.git
+[submodule "plugins/mission-control"]
+	path = plugins/mission-control
+	url = https://github.com/moses-y/mission-control.git
+[submodule "plugins/n8n-as-code"]
+	path = plugins/n8n-as-code
+	url = https://github.com/moses-y/n8n-as-code.git
+[submodule "plugins/no-ai-slop"]
+	path = plugins/no-ai-slop
+	url = https://github.com/moses-y/no-ai-slop.git
+[submodule "plugins/obsidian-baseline"]
+	path = plugins/obsidian-baseline
+	url = https://github.com/moses-y/obsidian-baseline.git
+[submodule "plugins/obsidian-mind"]
+	path = plugins/obsidian-mind
+	url = https://github.com/moses-y/obsidian-mind.git
+[submodule "plugins/obsidian-pdf-plus"]
+	path = plugins/obsidian-pdf-plus
+	url = https://github.com/moses-y/obsidian-pdf-plus.git
+[submodule "plugins/obsidian-pm"]
+	path = plugins/obsidian-pm
+	url = https://github.com/moses-y/obsidian-pm.git
+[submodule "plugins/obsidian-skills"]
+	path = plugins/obsidian-skills
+	url = https://github.com/moses-y/obsidian-skills.git
+[submodule "plugins/oh-my-mermaid"]
+	path = plugins/oh-my-mermaid
+	url = https://github.com/moses-y/oh-my-mermaid.git
+[submodule "plugins/okf-skills"]
+	path = plugins/okf-skills
+	url = https://github.com/moses-y/okf-skills.git
+[submodule "plugins/opc-skills"]
+	path = plugins/opc-skills
+	url = https://github.com/moses-y/opc-skills.git
+[submodule "plugins/pgbot"]
+	path = plugins/pgbot
+	url = https://github.com/moses-y/pgbot.git
+[submodule "plugins/playwright-skill"]
+	path = plugins/playwright-skill
+	url = https://github.com/moses-y/playwright-skill.git
+[submodule "plugins/ponytail"]
+	path = plugins/ponytail
+	url = https://github.com/moses-y/ponytail.git
+[submodule "plugins/qmd"]
+	path = plugins/qmd
+	url = https://github.com/moses-y/qmd.git
+[submodule "plugins/quint"]
+	path = plugins/quint
+	url = https://github.com/moses-y/quint.git
+[submodule "plugins/ralph-wiggum-marketer"]
+	path = plugins/ralph-wiggum-marketer
+	url = https://github.com/moses-y/ralph-wiggum-marketer.git
+[submodule "plugins/scanr"]
+	path = plugins/scanr
+	url = https://github.com/moses-y/scanr.git
+[submodule "plugins/sentrux"]
+	path = plugins/sentrux
+	url = https://github.com/moses-y/sentrux.git
+[submodule "plugins/skill-foundry"]
+	path = plugins/skill-foundry
+	url = https://github.com/moses-y/skill-foundry.git
+[submodule "plugins/skills-"]
+	path = plugins/skills-
+	url = https://github.com/moses-y/skills-.git
+[submodule "plugins/sloptrim"]
+	path = plugins/sloptrim
+	url = https://github.com/moses-y/sloptrim.git
+[submodule "plugins/startup-skill"]
+	path = plugins/startup-skill
+	url = https://github.com/moses-y/startup-skill.git
+[submodule "plugins/statewright"]
+	path = plugins/statewright
+	url = https://github.com/moses-y/statewright.git
+[submodule "plugins/superlevels"]
+	path = plugins/superlevels
+	url = https://github.com/moses-y/superlevels.git
+[submodule "plugins/ui-ux-pro-max-skill"]
+	path = plugins/ui-ux-pro-max-skill
+	url = https://github.com/moses-y/ui-ux-pro-max-skill.git
+[submodule "plugins/worktrunk"]
+	path = plugins/worktrunk
+	url = https://github.com/moses-y/worktrunk.git
+[submodule "prompts/Learn-Prompt-Hacking"]
+	path = prompts/Learn-Prompt-Hacking
+	url = https://github.com/moses-y/Learn-Prompt-Hacking.git
+[submodule "prompts/REA-Prompts"]
+	path = prompts/REA-Prompts
+	url = https://github.com/moses-y/REA-Prompts.git
+[submodule "prompts/ai-image-prompts-skill"]
+	path = prompts/ai-image-prompts-skill
+	url = https://github.com/moses-y/ai-image-prompts-skill.git
+[submodule "prompts/awesome-opus5-5-videos"]
+	path = prompts/awesome-opus5-5-videos
+	url = https://github.com/moses-y/awesome-opus5-5-videos.git
+[submodule "prompts/claude-code-system-prompts"]
+	path = prompts/claude-code-system-prompts
+	url = https://github.com/moses-y/claude-code-system-prompts.git
+[submodule "prompts/most-capable-agent-system-prompt"]
+	path = prompts/most-capable-agent-system-prompt
+	url = https://github.com/moses-y/most-capable-agent-system-prompt.git
+[submodule "prompts/system-prompts-and-models-of-ai-tools"]
+	path = prompts/system-prompts-and-models-of-ai-tools
+	url = https://github.com/moses-y/system-prompts-and-models-of-ai-tools.git
+[submodule "prompts/vibe-coding-prompt-template"]
+	path = prompts/vibe-coding-prompt-template
+	url = https://github.com/moses-y/vibe-coding-prompt-template.git
+[submodule "skills/AI-research-SKILLs"]
+	path = skills/AI-research-SKILLs
+	url = https://github.com/moses-y/AI-research-SKILLs.git
+[submodule "skills/Anthropic-Cybersecurity-Skills"]
+	path = skills/Anthropic-Cybersecurity-Skills
+	url = https://github.com/moses-y/Anthropic-Cybersecurity-Skills.git
+[submodule "skills/Apify-agent-skills"]
+	path = skills/Apify-agent-skills
+	url = https://github.com/moses-y/Apify-agent-skills.git
+[submodule "skills/Awesome-finance-skills"]
+	path = skills/Awesome-finance-skills
+	url = https://github.com/moses-y/Awesome-finance-skills.git
+[submodule "skills/BeautifulRust"]
+	path = skills/BeautifulRust
+	url = https://github.com/moses-y/BeautifulRust.git
+[submodule "skills/BrowserSkill"]
+	path = skills/BrowserSkill
+	url = https://github.com/moses-y/BrowserSkill.git
+[submodule "skills/ClaudeSkills"]
+	path = skills/ClaudeSkills
+	url = https://github.com/moses-y/ClaudeSkills.git
+[submodule "skills/DeepTutor"]
+	path = skills/DeepTutor
+	url = https://github.com/moses-y/DeepTutor.git
+[submodule "skills/Grafanaskills"]
+	path = skills/Grafanaskills
+	url = https://github.com/moses-y/Grafanaskills.git
+[submodule "skills/Hyper-Extract"]
+	path = skills/Hyper-Extract
+	url = https://github.com/moses-y/Hyper-Extract.git
+[submodule "skills/Interface-skills"]
+	path = skills/Interface-skills
+	url = https://github.com/moses-y/Interface-skills.git
+[submodule "skills/Memento-Skills"]
+	path = skills/Memento-Skills
+	url = https://github.com/moses-y/Memento-Skills.git
+[submodule "skills/OpenResearch"]
+	path = skills/OpenResearch
+	url = https://github.com/moses-y/OpenResearch.git
+[submodule "skills/ResumeSkills"]
+	path = skills/ResumeSkills
+	url = https://github.com/moses-y/ResumeSkills.git
+[submodule "skills/SciAgent-Skills"]
+	path = skills/SciAgent-Skills
+	url = https://github.com/moses-y/SciAgent-Skills.git
+[submodule "skills/SkillNet"]
+	path = skills/SkillNet
+	url = https://github.com/moses-y/SkillNet.git
+[submodule "skills/SwiftUI-Agent-Skill"]
+	path = skills/SwiftUI-Agent-Skill
+	url = https://github.com/moses-y/SwiftUI-Agent-Skill.git
+[submodule "skills/agent-skills"]
+	path = skills/agent-skills
+	url = https://github.com/moses-y/agent-skills.git
+[submodule "skills/agent-skillz"]
+	path = skills/agent-skillz
+	url = https://github.com/moses-y/agent-skillz.git
+[submodule "skills/agents-best-practices"]
+	path = skills/agents-best-practices
+	url = https://github.com/moses-y/agents-best-practices.git
+[submodule "skills/agentskills"]
+	path = skills/agentskills
+	url = https://github.com/moses-y/agentskills.git
+[submodule "skills/ai-design-skills"]
+	path = skills/ai-design-skills
+	url = https://github.com/moses-y/ai-design-skills.git
+[submodule "skills/ai-image-prompts-skill"]
+	path = skills/ai-image-prompts-skill
+	url = https://github.com/moses-y/ai-image-prompts-skill.git
+[submodule "skills/anatomy-skill"]
+	path = skills/anatomy-skill
+	url = https://github.com/moses-y/anatomy-skill.git
+[submodule "skills/android-reverse-engineering-skill"]
+	path = skills/android-reverse-engineering-skill
+	url = https://github.com/moses-y/android-reverse-engineering-skill.git
+[submodule "skills/api2cli"]
+	path = skills/api2cli
+	url = https://github.com/moses-y/api2cli.git
+[submodule "skills/app-store-screenshots"]
+	path = skills/app-store-screenshots
+	url = https://github.com/moses-y/app-store-screenshots.git
+[submodule "skills/appllama-skills"]
+	path = skills/appllama-skills
+	url = https://github.com/moses-y/appllama-skills.git
+[submodule "skills/arscontexta"]
+	path = skills/arscontexta
+	url = https://github.com/moses-y/arscontexta.git
+[submodule "skills/avoid-ai-writing"]
+	path = skills/avoid-ai-writing
+	url = https://github.com/moses-y/avoid-ai-writing.git
+[submodule "skills/axton-obsidian-visual-skills"]
+	path = skills/axton-obsidian-visual-skills
+	url = https://github.com/moses-y/axton-obsidian-visual-skills.git
+[submodule "skills/best-practices"]
+	path = skills/best-practices
+	url = https://github.com/moses-y/best-practices.git
+[submodule "skills/book-to-skill"]
+	path = skills/book-to-skill
+	url = https://github.com/moses-y/book-to-skill.git
+[submodule "skills/brooklyn-skills"]
+	path = skills/brooklyn-skills
+	url = https://github.com/moses-y/brooklyn-skills.git
+[submodule "skills/browser-harness"]
+	path = skills/browser-harness
+	url = https://github.com/moses-y/browser-harness.git
+[submodule "skills/cad-skill"]
+	path = skills/cad-skill
+	url = https://github.com/moses-y/cad-skill.git
+[submodule "skills/cap-table"]
+	path = skills/cap-table
+	url = https://github.com/moses-y/cap-table.git
+[submodule "skills/cashu-skill"]
+	path = skills/cashu-skill
+	url = https://github.com/moses-y/cashu-skill.git
+[submodule "skills/claude-scholar"]
+	path = skills/claude-scholar
+	url = https://github.com/moses-y/claude-scholar.git
+[submodule "skills/cli"]
+	path = skills/cli
+	url = https://github.com/moses-y/cli.git
+[submodule "skills/context-engineering-kit"]
+	path = skills/context-engineering-kit
+	url = https://github.com/moses-y/context-engineering-kit.git
+[submodule "skills/cyclomatic-complexity-skill"]
+	path = skills/cyclomatic-complexity-skill
+	url = https://github.com/moses-y/cyclomatic-complexity-skill.git
+[submodule "skills/dbt-agent-skills"]
+	path = skills/dbt-agent-skills
+	url = https://github.com/moses-y/dbt-agent-skills.git
+[submodule "skills/developer-skill-pack"]
+	path = skills/developer-skill-pack
+	url = https://github.com/moses-y/developer-skill-pack.git
+[submodule "skills/diagram-design"]
+	path = skills/diagram-design
+	url = https://github.com/moses-y/diagram-design.git
+[submodule "skills/drawio-skill"]
+	path = skills/drawio-skill
+	url = https://github.com/moses-y/drawio-skill.git
+[submodule "skills/elasticsearch-skill"]
+	path = skills/elasticsearch-skill
+	url = https://github.com/moses-y/elasticsearch-skill.git
+[submodule "skills/elephant-goldfish-model"]
+	path = skills/elephant-goldfish-model
+	url = https://github.com/moses-y/elephant-goldfish-model.git
+[submodule "skills/everything-claude-code"]
+	path = skills/everything-claude-code
+	url = https://github.com/moses-y/everything-claude-code.git
+[submodule "skills/fable-method"]
+	path = skills/fable-method
+	url = https://github.com/moses-y/fable-method.git
+[submodule "skills/flowspec"]
+	path = skills/flowspec
+	url = https://github.com/moses-y/flowspec.git
+[submodule "skills/flyai-skill"]
+	path = skills/flyai-skill
+	url = https://github.com/moses-y/flyai-skill.git
+[submodule "skills/generate-technical-infographic"]
+	path = skills/generate-technical-infographic
+	url = https://github.com/moses-y/generate-technical-infographic.git
+[submodule "skills/hermes-agent"]
+	path = skills/hermes-agent
+	url = https://github.com/moses-y/hermes-agent.git
+[submodule "skills/hipocampus"]
+	path = skills/hipocampus
+	url = https://github.com/moses-y/hipocampus.git
+[submodule "skills/img2threejs"]
+	path = skills/img2threejs
+	url = https://github.com/moses-y/img2threejs.git
+[submodule "skills/last30days-skill"]
+	path = skills/last30days-skill
+	url = https://github.com/moses-y/last30days-skill.git
+[submodule "skills/learn-from-session"]
+	path = skills/learn-from-session
+	url = https://github.com/moses-y/learn-from-session.git
+[submodule "skills/lich-skills"]
+	path = skills/lich-skills
+	url = https://github.com/moses-y/lich-skills.git
+[submodule "skills/loop-engineering"]
+	path = skills/loop-engineering
+	url = https://github.com/moses-y/loop-engineering.git
+[submodule "skills/medical-research-skills"]
+	path = skills/medical-research-skills
+	url = https://github.com/moses-y/medical-research-skills.git
+[submodule "skills/mercury-agent-skills"]
+	path = skills/mercury-agent-skills
+	url = https://github.com/moses-y/mercury-agent-skills.git
+[submodule "skills/noqa"]
+	path = skills/noqa
+	url = https://github.com/moses-y/noqa.git
+[submodule "skills/obsidian-skills"]
+	path = skills/obsidian-skills
+	url = https://github.com/moses-y/obsidian-skills.git
+[submodule "skills/okf-skills"]
+	path = skills/okf-skills
+	url = https://github.com/moses-y/okf-skills.git
+[submodule "skills/opc-skills"]
+	path = skills/opc-skills
+	url = https://github.com/moses-y/opc-skills.git
+[submodule "skills/openskills"]
+	path = skills/openskills
+	url = https://github.com/moses-y/openskills.git
+[submodule "skills/playwright-skill"]
+	path = skills/playwright-skill
+	url = https://github.com/moses-y/playwright-skill.git
+[submodule "skills/prod-UAE-Corporate-Tax-Skill"]
+	path = skills/prod-UAE-Corporate-Tax-Skill
+	url = https://github.com/moses-y/prod-UAE-Corporate-Tax-Skill.git
+[submodule "skills/product-launch-motion"]
+	path = skills/product-launch-motion
+	url = https://github.com/moses-y/product-launch-motion.git
+[submodule "skills/scientific-agent-skills"]
+	path = skills/scientific-agent-skills
+	url = https://github.com/moses-y/scientific-agent-skills.git
+[submodule "skills/second-brain-os"]
+	path = skills/second-brain-os
+	url = https://github.com/moses-y/second-brain-os.git
+[submodule "skills/security-audit-skill"]
+	path = skills/security-audit-skill
+	url = https://github.com/moses-y/security-audit-skill.git
+[submodule "skills/skill-foundry"]
+	path = skills/skill-foundry
+	url = https://github.com/moses-y/skill-foundry.git
+[submodule "skills/skills"]
+	path = skills/skills
+	url = https://github.com/moses-y/skills.git
+[submodule "skills/skills-"]
+	path = skills/skills-
+	url = https://github.com/moses-y/skills-.git
+[submodule "skills/skillsz"]
+	path = skills/skillsz
+	url = https://github.com/moses-y/skillsz.git
+[submodule "skills/spark-cli-skills"]
+	path = skills/spark-cli-skills
+	url = https://github.com/moses-y/spark-cli-skills.git
+[submodule "skills/startup-skill"]
+	path = skills/startup-skill
+	url = https://github.com/moses-y/startup-skill.git
+[submodule "skills/text-to-cad"]
+	path = skills/text-to-cad
+	url = https://github.com/moses-y/text-to-cad.git
+[submodule "skills/threejs-skills"]
+	path = skills/threejs-skills
+	url = https://github.com/moses-y/threejs-skills.git
+[submodule "skills/ui-ux-pro-max-skill"]
+	path = skills/ui-ux-pro-max-skill
+	url = https://github.com/moses-y/ui-ux-pro-max-skill.git
+[submodule "skills/unlazy"]
+	path = skills/unlazy
+	url = https://github.com/moses-y/unlazy.git
+[submodule "skills/video-use"]
+	path = skills/video-use
+	url = https://github.com/moses-y/video-use.git
+[submodule "skills/vision"]
+	path = skills/vision
+	url = https://github.com/moses-y/vision.git
+[submodule "skills/visual-explainer"]
+	path = skills/visual-explainer
+	url = https://github.com/moses-y/visual-explainer.git
+[submodule "skills/webclaw"]
+	path = skills/webclaw
+	url = https://github.com/moses-y/webclaw.git
+[submodule "skills/x-research-skill"]
+	path = skills/x-research-skill
+	url = https://github.com/moses-y/x-research-skill.git
+[submodule "skills/youtube-skills"]
+	path = skills/youtube-skills
+	url = https://github.com/moses-y/youtube-skills.git

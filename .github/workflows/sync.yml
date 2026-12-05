@@ -1,0 +1,26 @@
+name: Sync atlas
+
+# After the portfolio pipeline has published data/fields.json for the day.
+on:
+  schedule:
+    - cron: '30 7 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rebuild from published fields
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/sync-atlas.sh
+      - name: Commit if changed
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add -A
+          git diff --cached --quiet || { git commit -m "sync: refresh atlas from fields.json"; git push; }
