@@ -9,12 +9,12 @@ Synced daily by `scripts/sync-atlas.sh`. For the name-matched skills collection,
 
 Clone with `git clone --recurse-submodules`, or `git submodule update --init <field>/<repo>` for one.
 
-## Skills (89)
+## Agent skills (89)
 
-- [`agents-best-practices`](skills/agents-best-practices)
 - [`agent-skills`](skills/agent-skills)
-- [`agentskills`](skills/agentskills)
 - [`agent-skillz`](skills/agent-skillz)
+- [`agents-best-practices`](skills/agents-best-practices)
+- [`agentskills`](skills/agentskills)
 - [`ai-design-skills`](skills/ai-design-skills)
 - [`ai-image-prompts-skill`](skills/ai-image-prompts-skill)
 - [`AI-research-SKILLs`](skills/AI-research-SKILLs)
@@ -23,8 +23,8 @@ Clone with `git clone --recurse-submodules`, or `git submodule update --init <fi
 - [`Anthropic-Cybersecurity-Skills`](skills/Anthropic-Cybersecurity-Skills)
 - [`api2cli`](skills/api2cli)
 - [`Apify-agent-skills`](skills/Apify-agent-skills)
-- [`appllama-skills`](skills/appllama-skills)
 - [`app-store-screenshots`](skills/app-store-screenshots)
+- [`appllama-skills`](skills/appllama-skills)
 - [`arscontexta`](skills/arscontexta)
 - [`avoid-ai-writing`](skills/avoid-ai-writing)
 - [`Awesome-finance-skills`](skills/Awesome-finance-skills)
@@ -101,7 +101,7 @@ Clone with `git clone --recurse-submodules`, or `git submodule update --init <fi
 - [`x-research-skill`](skills/x-research-skill)
 - [`youtube-skills`](skills/youtube-skills)
 
-## Plugins (81)
+## Plugins and extensions (81)
 
 - [`agentmemory`](plugins/agentmemory)
 - [`agents-cli`](plugins/agents-cli)
@@ -185,7 +185,7 @@ Clone with `git clone --recurse-submodules`, or `git submodule update --init <fi
 - [`Understand-Anything`](plugins/Understand-Anything)
 - [`worktrunk`](plugins/worktrunk)
 
-## MCP (21)
+## MCP servers and tooling (21)
 
 - [`anythingmcp`](mcp/anythingmcp)
 - [`atomic-mail-agentic`](mcp/atomic-mail-agentic)
@@ -209,7 +209,7 @@ Clone with `git clone --recurse-submodules`, or `git submodule update --init <fi
 - [`world-intel-mcp`](mcp/world-intel-mcp)
 - [`x64dbg-mcp-server`](mcp/x64dbg-mcp-server)
 
-## Claude Code (15)
+## Claude Code tooling (15)
 
 - [`claude-brain`](claude-code/claude-brain)
 - [`claude-code`](claude-code/claude-code)
@@ -242,7 +242,7 @@ Clone with `git clone --recurse-submodules`, or `git submodule update --init <fi
 - [`supermemory`](memory/supermemory)
 - [`TencentDB-Agent-Memory`](memory/TencentDB-Agent-Memory)
 
-## Prompts (8)
+## Prompt collections (8)
 
 - [`ai-image-prompts-skill`](prompts/ai-image-prompts-skill)
 - [`awesome-opus5-5-videos`](prompts/awesome-opus5-5-videos)
