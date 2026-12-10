@@ -1,3 +1,6 @@
+[submodule "claude-code/awesome-claude-trading"]
+	path = claude-code/awesome-claude-trading
+	url = https://github.com/moses-y/awesome-claude-trading.git
 [submodule "claude-code/claude-brain"]
 	path = claude-code/claude-brain
 	url = https://github.com/moses-y/claude-brain.git
@@ -88,6 +91,9 @@
 [submodule "mcp/fastapi_mcp"]
 	path = mcp/fastapi_mcp
 	url = https://github.com/moses-y/fastapi_mcp.git
+[submodule "mcp/ffmpeg-skill"]
+	path = mcp/ffmpeg-skill
+	url = https://github.com/moses-y/ffmpeg-skill.git
 [submodule "mcp/freecad-mcp"]
 	path = mcp/freecad-mcp
 	url = https://github.com/moses-y/freecad-mcp.git
@@ -187,6 +193,9 @@
 [submodule "plugins/Obsidian-CodeSpace"]
 	path = plugins/Obsidian-CodeSpace
 	url = https://github.com/moses-y/Obsidian-CodeSpace.git
+[submodule "plugins/PID-to-Knowledge-Graph"]
+	path = plugins/PID-to-Knowledge-Graph
+	url = https://github.com/moses-y/PID-to-Knowledge-Graph.git
 [submodule "plugins/ResumeSkills"]
 	path = plugins/ResumeSkills
 	url = https://github.com/moses-y/ResumeSkills.git
@@ -286,6 +295,9 @@
 [submodule "plugins/fastapi-vscode"]
 	path = plugins/fastapi-vscode
 	url = https://github.com/moses-y/fastapi-vscode.git
+[submodule "plugins/ffmpeg-skill"]
+	path = plugins/ffmpeg-skill
+	url = https://github.com/moses-y/ffmpeg-skill.git
 [submodule "plugins/flowspec"]
 	path = plugins/flowspec
 	url = https://github.com/moses-y/flowspec.git
@@ -496,6 +508,9 @@
 [submodule "skills/OpenResearch"]
 	path = skills/OpenResearch
 	url = https://github.com/moses-y/OpenResearch.git
+[submodule "skills/PID-to-Knowledge-Graph"]
+	path = skills/PID-to-Knowledge-Graph
+	url = https://github.com/moses-y/PID-to-Knowledge-Graph.git
 [submodule "skills/Remotion-skills"]
 	path = skills/Remotion-skills
 	url = https://github.com/moses-y/Remotion-skills.git
@@ -613,6 +628,9 @@
 [submodule "skills/fable-method"]
 	path = skills/fable-method
 	url = https://github.com/moses-y/fable-method.git
+[submodule "skills/ffmpeg-skill"]
+	path = skills/ffmpeg-skill
+	url = https://github.com/moses-y/ffmpeg-skill.git
 [submodule "skills/flowspec"]
 	path = skills/flowspec
 	url = https://github.com/moses-y/flowspec.git
@@ -718,6 +736,9 @@
 [submodule "skills/text-to-cad"]
 	path = skills/text-to-cad
 	url = https://github.com/moses-y/text-to-cad.git
+[submodule "skills/threejs-game-skills"]
+	path = skills/threejs-game-skills
+	url = https://github.com/moses-y/threejs-game-skills.git
 [submodule "skills/threejs-skills"]
 	path = skills/threejs-skills
 	url = https://github.com/moses-y/threejs-skills.git

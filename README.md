@@ -9,7 +9,7 @@ Synced daily by `scripts/sync-atlas.sh`. For the name-matched skills collection,
 
 Clone with `git clone --recurse-submodules`, or `git submodule update --init <field>/<repo>` for one.
 
-## Skills (97)
+## Skills (100)
 
 - [`agent-skills`](skills/agent-skills)
 - [`agent-skillz`](skills/agent-skillz)
@@ -53,6 +53,7 @@ Clone with `git clone --recurse-submodules`, or `git submodule update --init <fi
 - [`elephant-goldfish-model`](skills/elephant-goldfish-model)
 - [`everything-claude-code`](skills/everything-claude-code)
 - [`fable-method`](skills/fable-method)
+- [`ffmpeg-skill`](skills/ffmpeg-skill)
 - [`flowspec`](skills/flowspec)
 - [`flyai-skill`](skills/flyai-skill)
 - [`generate-technical-infographic`](skills/generate-technical-infographic)
@@ -78,6 +79,7 @@ Clone with `git clone --recurse-submodules`, or `git submodule update --init <fi
 - [`opc-skills`](skills/opc-skills)
 - [`OpenResearch`](skills/OpenResearch)
 - [`openskills`](skills/openskills)
+- [`PID-to-Knowledge-Graph`](skills/PID-to-Knowledge-Graph)
 - [`playwright-skill`](skills/playwright-skill)
 - [`prod-UAE-Corporate-Tax-Skill`](skills/prod-UAE-Corporate-Tax-Skill)
 - [`product-launch-motion`](skills/product-launch-motion)
@@ -98,6 +100,7 @@ Clone with `git clone --recurse-submodules`, or `git submodule update --init <fi
 - [`SwiftUI-Agent-Skill`](skills/SwiftUI-Agent-Skill)
 - [`taste-skill`](skills/taste-skill)
 - [`text-to-cad`](skills/text-to-cad)
+- [`threejs-game-skills`](skills/threejs-game-skills)
 - [`threejs-skills`](skills/threejs-skills)
 - [`ui-ux-pro-max-skill`](skills/ui-ux-pro-max-skill)
 - [`unlazy`](skills/unlazy)
@@ -109,7 +112,7 @@ Clone with `git clone --recurse-submodules`, or `git submodule update --init <fi
 - [`x-research-skill`](skills/x-research-skill)
 - [`youtube-skills`](skills/youtube-skills)
 
-## Plugins (89)
+## Plugins (91)
 
 - [`agentmemory`](plugins/agentmemory)
 - [`agents-cli`](plugins/agents-cli)
@@ -142,6 +145,7 @@ Clone with `git clone --recurse-submodules`, or `git submodule update --init <fi
 - [`everything-claude-code`](plugins/everything-claude-code)
 - [`fable-method`](plugins/fable-method)
 - [`fastapi-vscode`](plugins/fastapi-vscode)
+- [`ffmpeg-skill`](plugins/ffmpeg-skill)
 - [`flowspec`](plugins/flowspec)
 - [`flyai-skill`](plugins/flyai-skill)
 - [`govctl`](plugins/govctl)
@@ -177,6 +181,7 @@ Clone with `git clone --recurse-submodules`, or `git submodule update --init <fi
 - [`okf-skills`](plugins/okf-skills)
 - [`opc-skills`](plugins/opc-skills)
 - [`pgbot`](plugins/pgbot)
+- [`PID-to-Knowledge-Graph`](plugins/PID-to-Knowledge-Graph)
 - [`playwright-skill`](plugins/playwright-skill)
 - [`ponytail`](plugins/ponytail)
 - [`qmd`](plugins/qmd)
@@ -201,7 +206,7 @@ Clone with `git clone --recurse-submodules`, or `git submodule update --init <fi
 - [`unslop`](plugins/unslop)
 - [`worktrunk`](plugins/worktrunk)
 
-## MCP (23)
+## MCP (24)
 
 - [`anythingmcp`](mcp/anythingmcp)
 - [`atomic-mail-agentic`](mcp/atomic-mail-agentic)
@@ -209,6 +214,7 @@ Clone with `git clone --recurse-submodules`, or `git submodule update --init <fi
 - [`continuum`](mcp/continuum)
 - [`cve-mcp-server`](mcp/cve-mcp-server)
 - [`fastapi_mcp`](mcp/fastapi_mcp)
+- [`ffmpeg-skill`](mcp/ffmpeg-skill)
 - [`freecad-mcp`](mcp/freecad-mcp)
 - [`luma-events-mcp`](mcp/luma-events-mcp)
 - [`mcp-for-blender`](mcp/mcp-for-blender)
@@ -227,8 +233,9 @@ Clone with `git clone --recurse-submodules`, or `git submodule update --init <fi
 - [`world-intel-mcp`](mcp/world-intel-mcp)
 - [`x64dbg-mcp-server`](mcp/x64dbg-mcp-server)
 
-## Claude Code (15)
+## Claude Code (16)
 
+- [`awesome-claude-trading`](claude-code/awesome-claude-trading)
 - [`claude-brain`](claude-code/claude-brain)
 - [`claude-code`](claude-code/claude-code)
 - [`claude-code-remote`](claude-code/claude-code-remote)
