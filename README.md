@@ -9,7 +9,7 @@ Synced daily by `scripts/sync-atlas.sh`. For the name-matched skills collection,
 
 Clone with `git clone --recurse-submodules`, or `git submodule update --init <field>/<repo>` for one.
 
-## Skills (100)
+## Skills (101)
 
 - [`agent-skills`](skills/agent-skills)
 - [`agent-skillz`](skills/agent-skillz)
@@ -68,6 +68,7 @@ Clone with `git clone --recurse-submodules`, or `git submodule update --init <fi
 - [`learn-from-session`](skills/learn-from-session)
 - [`lich-skills`](skills/lich-skills)
 - [`loop-engineering`](skills/loop-engineering)
+- [`mechanical-engineering-skills`](skills/mechanical-engineering-skills)
 - [`medical-research-skills`](skills/medical-research-skills)
 - [`Memento-Skills`](skills/Memento-Skills)
 - [`mengto-skills`](skills/mengto-skills)

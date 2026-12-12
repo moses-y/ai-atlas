@@ -664,6 +664,9 @@
 [submodule "skills/loop-engineering"]
 	path = skills/loop-engineering
 	url = https://github.com/moses-y/loop-engineering.git
+[submodule "skills/mechanical-engineering-skills"]
+	path = skills/mechanical-engineering-skills
+	url = https://github.com/moses-y/mechanical-engineering-skills.git
 [submodule "skills/medical-research-skills"]
 	path = skills/medical-research-skills
 	url = https://github.com/moses-y/medical-research-skills.git
