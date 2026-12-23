@@ -207,7 +207,7 @@ Clone with `git clone --recurse-submodules`, or `git submodule update --init <fi
 - [`unslop`](plugins/unslop)
 - [`worktrunk`](plugins/worktrunk)
 
-## MCP (24)
+## MCP (25)
 
 - [`anythingmcp`](mcp/anythingmcp)
 - [`atomic-mail-agentic`](mcp/atomic-mail-agentic)
@@ -230,6 +230,7 @@ Clone with `git clone --recurse-submodules`, or `git submodule update --init <fi
 - [`opennews-mcp`](mcp/opennews-mcp)
 - [`ProxmoxMCP-Plus`](mcp/ProxmoxMCP-Plus)
 - [`SocratiCode`](mcp/SocratiCode)
+- [`usb-rea`](mcp/usb-rea)
 - [`webclaw`](mcp/webclaw)
 - [`world-intel-mcp`](mcp/world-intel-mcp)
 - [`x64dbg-mcp-server`](mcp/x64dbg-mcp-server)

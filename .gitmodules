@@ -127,6 +127,9 @@
 [submodule "mcp/opennews-mcp"]
 	path = mcp/opennews-mcp
 	url = https://github.com/moses-y/opennews-mcp.git
+[submodule "mcp/usb-rea"]
+	path = mcp/usb-rea
+	url = https://github.com/moses-y/usb-rea.git
 [submodule "mcp/webclaw"]
 	path = mcp/webclaw
 	url = https://github.com/moses-y/webclaw.git
