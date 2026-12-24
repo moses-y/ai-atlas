@@ -427,6 +427,9 @@
 [submodule "plugins/sloptrim"]
 	path = plugins/sloptrim
 	url = https://github.com/moses-y/sloptrim.git
+[submodule "plugins/spannercg"]
+	path = plugins/spannercg
+	url = https://github.com/moses-y/spannercg.git
 [submodule "plugins/startup-skill"]
 	path = plugins/startup-skill
 	url = https://github.com/moses-y/startup-skill.git

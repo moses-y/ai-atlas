@@ -113,7 +113,7 @@ Clone with `git clone --recurse-submodules`, or `git submodule update --init <fi
 - [`x-research-skill`](skills/x-research-skill)
 - [`youtube-skills`](skills/youtube-skills)
 
-## Plugins (91)
+## Plugins (92)
 
 - [`agentmemory`](plugins/agentmemory)
 - [`agents-cli`](plugins/agents-cli)
@@ -197,6 +197,7 @@ Clone with `git clone --recurse-submodules`, or `git submodule update --init <fi
 - [`skills-`](plugins/skills-)
 - [`sloptrim`](plugins/sloptrim)
 - [`SocratiCode`](plugins/SocratiCode)
+- [`spannercg`](plugins/spannercg)
 - [`startup-skill`](plugins/startup-skill)
 - [`statewright`](plugins/statewright)
 - [`superlevels`](plugins/superlevels)
