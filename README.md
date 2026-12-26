@@ -9,7 +9,7 @@ Synced daily by `scripts/sync-atlas.sh`. For the name-matched skills collection,
 
 Clone with `git clone --recurse-submodules`, or `git submodule update --init <field>/<repo>` for one.
 
-## Skills (101)
+## Skills (104)
 
 - [`agent-skills`](skills/agent-skills)
 - [`agent-skillz`](skills/agent-skillz)
@@ -20,6 +20,7 @@ Clone with `git clone --recurse-submodules`, or `git submodule update --init <fi
 - [`ai-image-prompts-skill`](skills/ai-image-prompts-skill)
 - [`AI-research-SKILLs`](skills/AI-research-SKILLs)
 - [`anatomy-skill`](skills/anatomy-skill)
+- [`anchor-modeling-skill`](skills/anchor-modeling-skill)
 - [`android-reverse-engineering-skill`](skills/android-reverse-engineering-skill)
 - [`Anthropic-Cybersecurity-Skills`](skills/Anthropic-Cybersecurity-Skills)
 - [`api2cli`](skills/api2cli)
@@ -54,6 +55,7 @@ Clone with `git clone --recurse-submodules`, or `git submodule update --init <fi
 - [`everything-claude-code`](skills/everything-claude-code)
 - [`fable-method`](skills/fable-method)
 - [`ffmpeg-skill`](skills/ffmpeg-skill)
+- [`financial-services`](skills/financial-services)
 - [`flowspec`](skills/flowspec)
 - [`flyai-skill`](skills/flyai-skill)
 - [`generate-technical-infographic`](skills/generate-technical-infographic)
@@ -86,6 +88,7 @@ Clone with `git clone --recurse-submodules`, or `git submodule update --init <fi
 - [`product-launch-motion`](skills/product-launch-motion)
 - [`Remotion-skills`](skills/Remotion-skills)
 - [`ResumeSkills`](skills/ResumeSkills)
+- [`sabotage-finder`](skills/sabotage-finder)
 - [`SciAgent-Skills`](skills/SciAgent-Skills)
 - [`scientific-agent-skills`](skills/scientific-agent-skills)
 - [`second-brain-os`](skills/second-brain-os)
@@ -113,7 +116,7 @@ Clone with `git clone --recurse-submodules`, or `git submodule update --init <fi
 - [`x-research-skill`](skills/x-research-skill)
 - [`youtube-skills`](skills/youtube-skills)
 
-## Plugins (92)
+## Plugins (93)
 
 - [`agentmemory`](plugins/agentmemory)
 - [`agents-cli`](plugins/agents-cli)
@@ -147,6 +150,7 @@ Clone with `git clone --recurse-submodules`, or `git submodule update --init <fi
 - [`fable-method`](plugins/fable-method)
 - [`fastapi-vscode`](plugins/fastapi-vscode)
 - [`ffmpeg-skill`](plugins/ffmpeg-skill)
+- [`financial-services`](plugins/financial-services)
 - [`flowspec`](plugins/flowspec)
 - [`flyai-skill`](plugins/flyai-skill)
 - [`govctl`](plugins/govctl)

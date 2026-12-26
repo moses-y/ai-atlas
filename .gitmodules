@@ -301,6 +301,9 @@
 [submodule "plugins/ffmpeg-skill"]
 	path = plugins/ffmpeg-skill
 	url = https://github.com/moses-y/ffmpeg-skill.git
+[submodule "plugins/financial-services"]
+	path = plugins/financial-services
+	url = https://github.com/moses-y/financial-services.git
 [submodule "plugins/flowspec"]
 	path = plugins/flowspec
 	url = https://github.com/moses-y/flowspec.git
@@ -556,6 +559,9 @@
 [submodule "skills/anatomy-skill"]
 	path = skills/anatomy-skill
 	url = https://github.com/moses-y/anatomy-skill.git
+[submodule "skills/anchor-modeling-skill"]
+	path = skills/anchor-modeling-skill
+	url = https://github.com/moses-y/anchor-modeling-skill.git
 [submodule "skills/android-reverse-engineering-skill"]
 	path = skills/android-reverse-engineering-skill
 	url = https://github.com/moses-y/android-reverse-engineering-skill.git
@@ -637,6 +643,9 @@
 [submodule "skills/ffmpeg-skill"]
 	path = skills/ffmpeg-skill
 	url = https://github.com/moses-y/ffmpeg-skill.git
+[submodule "skills/financial-services"]
+	path = skills/financial-services
+	url = https://github.com/moses-y/financial-services.git
 [submodule "skills/flowspec"]
 	path = skills/flowspec
 	url = https://github.com/moses-y/flowspec.git
@@ -709,6 +718,9 @@
 [submodule "skills/product-launch-motion"]
 	path = skills/product-launch-motion
 	url = https://github.com/moses-y/product-launch-motion.git
+[submodule "skills/sabotage-finder"]
+	path = skills/sabotage-finder
+	url = https://github.com/moses-y/sabotage-finder.git
 [submodule "skills/scientific-agent-skills"]
 	path = skills/scientific-agent-skills
 	url = https://github.com/moses-y/scientific-agent-skills.git
