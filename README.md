@@ -9,7 +9,7 @@ Synced daily by `scripts/sync-atlas.sh`. For the name-matched skills collection,
 
 Clone with `git clone --recurse-submodules`, or `git submodule update --init <field>/<repo>` for one.
 
-## Skills (104)
+## Skills (105)
 
 - [`agent-skills`](skills/agent-skills)
 - [`agent-skillz`](skills/agent-skillz)
@@ -101,6 +101,7 @@ Clone with `git clone --recurse-submodules`, or `git submodule update --init <fi
 - [`skillz`](skills/skillz)
 - [`spark-cli-skills`](skills/spark-cli-skills)
 - [`startup-skill`](skills/startup-skill)
+- [`superdesign-skill`](skills/superdesign-skill)
 - [`SwiftUI-Agent-Skill`](skills/SwiftUI-Agent-Skill)
 - [`taste-skill`](skills/taste-skill)
 - [`text-to-cad`](skills/text-to-cad)
@@ -116,7 +117,7 @@ Clone with `git clone --recurse-submodules`, or `git submodule update --init <fi
 - [`x-research-skill`](skills/x-research-skill)
 - [`youtube-skills`](skills/youtube-skills)
 
-## Plugins (93)
+## Plugins (94)
 
 - [`agentmemory`](plugins/agentmemory)
 - [`agents-cli`](plugins/agents-cli)
@@ -204,6 +205,7 @@ Clone with `git clone --recurse-submodules`, or `git submodule update --init <fi
 - [`spannercg`](plugins/spannercg)
 - [`startup-skill`](plugins/startup-skill)
 - [`statewright`](plugins/statewright)
+- [`superdesign-skill`](plugins/superdesign-skill)
 - [`superlevels`](plugins/superlevels)
 - [`SwiftUI-Agent-Skill`](plugins/SwiftUI-Agent-Skill)
 - [`taste-skill`](plugins/taste-skill)

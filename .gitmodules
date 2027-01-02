@@ -439,6 +439,9 @@
 [submodule "plugins/statewright"]
 	path = plugins/statewright
 	url = https://github.com/moses-y/statewright.git
+[submodule "plugins/superdesign-skill"]
+	path = plugins/superdesign-skill
+	url = https://github.com/moses-y/superdesign-skill.git
 [submodule "plugins/superlevels"]
 	path = plugins/superlevels
 	url = https://github.com/moses-y/superlevels.git
@@ -751,6 +754,9 @@
 [submodule "skills/startup-skill"]
 	path = skills/startup-skill
 	url = https://github.com/moses-y/startup-skill.git
+[submodule "skills/superdesign-skill"]
+	path = skills/superdesign-skill
+	url = https://github.com/moses-y/superdesign-skill.git
 [submodule "skills/taste-skill"]
 	path = skills/taste-skill
 	url = https://github.com/moses-y/taste-skill.git
